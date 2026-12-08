@@ -73,3 +73,6 @@ docs/li-*
 .cursor/rules/tools/pwm-ramp-test/pwm-ramp-test
 bin/
 .llm/
+
+# Built example binaries
+examples/pwm-controller/pwm-controller
